@@ -3,7 +3,7 @@
 This is the docs hub for **Lunary**, my CIS-486 capstone. Below are some materials to reference as I've developed:
 
 - [**Deployment Guide**]
-- [**Debug Case Study**]
+- [**Debug Case Study**](Debug-Case-Study)
 
 ## Quick Links
 - Production site: https://lunary.barrycumbie.com/
